@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Update This",
+  "description": "Right-click any element to capture context, send prompts, and orchestrate AI-powered code updates.",
+  "version": "0.1.0",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "contextMenus",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  ],
+  "devtools_page": "devtools.html",
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "prompt-modal.html",
+        "prompt-modal.css",
+        "console-hook.js"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

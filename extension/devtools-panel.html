@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Update This Panel</title>
+    <link rel="stylesheet" href="devtools-panel.css" />
+  </head>
+  <body>
+    <div id="panel">
+      <aside id="run-sidebar">
+        <h2>Runs</h2>
+        <ul id="run-list"></ul>
+      </aside>
+      <section id="details">
+        <header>
+          <h1 id="run-title">Select a run</h1>
+          <div id="run-meta"></div>
+        </header>
+        <article>
+          <h3>Summary</h3>
+          <p id="run-summary">No run selected.</p>
+        </article>
+        <article>
+          <h3>Logs</h3>
+          <pre id="run-logs"></pre>
+        </article>
+        <article>
+          <h3>Diffs</h3>
+          <div id="run-diffs"></div>
+        </article>
+      </section>
+    </div>
+    <script src="devtools-panel.js" type="module"></script>
+  </body>
+</html>

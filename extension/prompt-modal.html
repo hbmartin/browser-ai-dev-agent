@@ -1,0 +1,26 @@
+<div class="update-this-overlay">
+  <div class="update-this-backdrop"></div>
+  <div class="update-this-dialog" role="dialog" aria-modal="true" aria-labelledby="update-this-title">
+    <header class="update-this-header">
+      <div class="update-this-header__title">
+        <span id="update-this-title">Update this element</span>
+        <small class="update-this-header__selector" data-element-selector></small>
+      </div>
+      <button type="button" class="update-this-button update-this-button--ghost" data-action="cancel" aria-label="Close">
+        ×
+      </button>
+    </header>
+    <section class="update-this-body">
+      <label class="update-this-label" for="update-this-prompt">What should change?</label>
+      <textarea class="update-this-input" name="update-this-prompt" id="update-this-prompt" rows="5" placeholder="Describe the changes you want (e.g. ‘Make this button green and add a loading spinner’)"></textarea>
+      <div class="update-this-context">
+        <span class="update-this-context__label">Element text:</span>
+        <pre class="update-this-context__snippet" data-element-snippet></pre>
+      </div>
+    </section>
+    <footer class="update-this-footer">
+      <button type="button" class="update-this-button update-this-button--ghost" data-action="cancel">Cancel</button>
+      <button type="button" class="update-this-button update-this-button--primary" data-action="submit">Send to agent</button>
+    </footer>
+  </div>
+</div>
